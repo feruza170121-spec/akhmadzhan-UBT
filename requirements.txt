@@ -1,2 +1,1 @@
-streamlit
-supabase>=2.18
+streamlit>=1.68,<2
